@@ -1,0 +1,62 @@
+{
+  "GlobalObjectId_V1-2-1c0a455cd4ff94ea9850bbada82d3ffc-1512172348-0": {
+    "GameObjectId": "GlobalObjectId_V1-2-1c0a455cd4ff94ea9850bbada82d3ffc-1512172348-0",
+    "SectionColorRed": 0.76,
+    "SectionColorGreen": 0.56,
+    "SectionColorBlue": 0.3,
+    "SectionAltColorRed": 0.76,
+    "SectionAltColorGreen": 0.56,
+    "SectionAltColorBlue": 0.3,
+    "RemoveSectionDuringBuild": false
+  },
+  "GlobalObjectId_V1-2-1c0a455cd4ff94ea9850bbada82d3ffc-718339008-0": {
+    "GameObjectId": "GlobalObjectId_V1-2-1c0a455cd4ff94ea9850bbada82d3ffc-718339008-0",
+    "SectionColorRed": 0.35,
+    "SectionColorGreen": 0.35,
+    "SectionColorBlue": 0.77,
+    "SectionAltColorRed": 0.35,
+    "SectionAltColorGreen": 0.35,
+    "SectionAltColorBlue": 0.77,
+    "RemoveSectionDuringBuild": false
+  },
+  "GlobalObjectId_V1-2-1c0a455cd4ff94ea9850bbada82d3ffc-1252104410-0": {
+    "GameObjectId": "GlobalObjectId_V1-2-1c0a455cd4ff94ea9850bbada82d3ffc-1252104410-0",
+    "SectionColorRed": 0.35,
+    "SectionColorGreen": 0.77,
+    "SectionColorBlue": 0.35,
+    "SectionAltColorRed": 0.35,
+    "SectionAltColorGreen": 0.77,
+    "SectionAltColorBlue": 0.35,
+    "RemoveSectionDuringBuild": false
+  },
+  "GlobalObjectId_V1-2-1c0a455cd4ff94ea9850bbada82d3ffc-1342074303-0": {
+    "GameObjectId": "GlobalObjectId_V1-2-1c0a455cd4ff94ea9850bbada82d3ffc-1342074303-0",
+    "SectionColorRed": 0.77,
+    "SectionColorGreen": 0.0,
+    "SectionColorBlue": 0.77,
+    "SectionAltColorRed": 0.77,
+    "SectionAltColorGreen": 0.0,
+    "SectionAltColorBlue": 0.77,
+    "RemoveSectionDuringBuild": false
+  },
+  "GlobalObjectId_V1-2-1c0a455cd4ff94ea9850bbada82d3ffc-881492259-0": {
+    "GameObjectId": "GlobalObjectId_V1-2-1c0a455cd4ff94ea9850bbada82d3ffc-881492259-0",
+    "SectionColorRed": 0.0,
+    "SectionColorGreen": 0.77,
+    "SectionColorBlue": 0.77,
+    "SectionAltColorRed": 0.0,
+    "SectionAltColorGreen": 0.77,
+    "SectionAltColorBlue": 0.77,
+    "RemoveSectionDuringBuild": false
+  },
+  "GlobalObjectId_V1-2-1c0a455cd4ff94ea9850bbada82d3ffc-266496063-0": {
+    "GameObjectId": "GlobalObjectId_V1-2-1c0a455cd4ff94ea9850bbada82d3ffc-266496063-0",
+    "SectionColorRed": 0.35,
+    "SectionColorGreen": 0.77,
+    "SectionColorBlue": 0.35,
+    "SectionAltColorRed": 0.35,
+    "SectionAltColorGreen": 0.77,
+    "SectionAltColorBlue": 0.35,
+    "RemoveSectionDuringBuild": false
+  }
+}
